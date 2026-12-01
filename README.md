@@ -107,6 +107,7 @@ Argument formats, as parsed in `src/mwlib/mwlib.c`:
 
 ## Status and limitations
 
+- The MuJoCo example was verified on 1 December 2026 from a fresh clone in a clean virtual environment (macOS arm64, Python 3.11, mujoco 4.1.0, installed from `mujoco_example/requirements.txt`): the headless run and the `--record` run both pass. With the viewer (`mjpython mujoco_example/run.py --view`) it was run once and passed.
 - This is research code written in 2017 for ROS 1. In preparing this README it was not built or run: ROS, the Mercury API and a reader were not available. Only the MuJoCo example was run (macOS, Python 3.11, MuJoCo 4.0.1), and it uses a simulated reader.
 - The build files need the edits listed under "Build" before the ROS node can be built.
 - If connecting to the reader fails, `RFID` in `mwlib.c` reports the error and exits the process.
